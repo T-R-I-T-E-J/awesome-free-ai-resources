@@ -84,6 +84,7 @@
 #### 💬 **Chat & Assistants**
 
 - 🤖 [ChatGPT](https://chat.openai.com) - OpenAI's conversational AI
+- 🎭 [WSUP AI](https://wsupai.app/) - Free AI character chat, no sign up (SFW only)
 - 🧠 [Claude](https://claude.ai) - Anthropic's AI assistant
 - 🔍 [Perplexity AI](https://perplexity.ai) - AI-powered search
 - 💎 [Google Gemini](https://gemini.google.com) - Google's multimodal AI
