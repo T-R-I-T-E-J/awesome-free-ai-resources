@@ -88,6 +88,7 @@
 - 🔍 [Perplexity AI](https://perplexity.ai) - AI-powered search
 - 💎 [Google Gemini](https://gemini.google.com) - Google's multimodal AI
 - ⚡ [Antigravity](https://deepmind.google/technologies/gemini/) - DeepMind's coding AI
+- 🤖 [Seb AI](https://sebaioffical.lovable.app) - Free AI chat, no sign-up needed, free models S1 Mini, S1, S1 Pro, S2, Coder and S3 trained by Seb AI Inc (premium S4/S4.1), API: https://sebaioffical.lovable.app/api/sebaiapi
 
 </td>
 <td width="50%">
